@@ -1,0 +1,12 @@
+# Vanilla Sun+
+
+Refreshes the vanilla sun with a brighter look and softer glow while keeping the original pixel-art style.
+
+Published on [Modrinth](https://modrinth.com/resourcepack/vanilla-sun-plus).
+
+## Included versions
+
+- `1.1_1.21.9-26.3` — Vanilla Clouds+ 1.21.9-26.3
+- `1.1_1.6.1-1.21.8` — Vanilla Sun+ 1.6.1-1.21.8
+
+Each version's resource-pack zip is in `versions/<version>/` with its original filename. See [CHANGELOG.md](CHANGELOG.md) for the release notes.
